@@ -1,0 +1,19 @@
+===== DAILY SALES REPORT (2026-11-22) =====
+Tracking since        : 10:39:30
+Total orders received : 1
+  Waiting / Preparing : 0 / 0
+  Ready / Collected   : 0 / 1
+  Cancelled           : 0
+Revenue (excl. cancelled): Rs.145.00
+Average order value   : Rs.145.00
+
+Item-wise sales (highest first):
+  Aloo Paratha             1 sold
+  Idli Sambar              1 sold
+  Poha                     1 sold
+  Veg Sandwich             1 sold
+Best seller: Aloo Paratha (1 sold)
+
+Revenue by category:
+  Breakfast    Rs.145.00
+=============================================

@@ -1,0 +1,16 @@
+1|Poha|Breakfast|30.0|5|20
+2|Aloo Paratha|Breakfast|40.0|8|20
+3|Veg Sandwich|Breakfast|35.0|6|25
+4|Idli Sambar|Breakfast|40.0|6|20
+5|Rajma Chawal|Meals|70.0|10|30
+6|Chole Bhature|Meals|80.0|12|25
+7|Veg Thali|Meals|100.0|15|20
+8|Veg Biryani|Meals|90.0|12|20
+9|Samosa|Snacks|15.0|3|50
+10|French Fries|Snacks|50.0|7|30
+11|Veg Burger|Snacks|60.0|8|25
+12|Veg Momos|Snacks|50.0|9|30
+13|Masala Chai|Beverages|15.0|3|60
+14|Cold Coffee|Beverages|50.0|4|30
+15|Lemon Soda|Beverages|25.0|2|40
+16|Mango Shake|Beverages|60.0|5|25
