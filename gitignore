@@ -1,0 +1,23 @@
+# Compiled Java
+*.class
+
+# Generated at runtime
+sales_report.txt
+reports/
+
+# Unrelated scratch file
+practise.py
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+out/
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
